@@ -18,7 +18,7 @@ export default function Layout({ children }: LayoutProps) {
   };
   const handleResumeDownload = () => {
     toast.success("downloading resume");
-    const dummyResumeLink = "https://drive.google.com/uc?export=download&id=1dummy_resume_id";
+    const dummyResumeLink = "https://drive.google.com/file/d/1KpIE6p_dbUDfWmLZOr62-JO-BSm7zBUV/view?usp=drive_link";
     const anchor = document.createElement("a");
     anchor.href = dummyResumeLink;
     anchor.download = "Akhilesh_Resume.pdf";
